@@ -15,7 +15,7 @@ ENV POSTGRES_DB=dvdrental \
 COPY dvdrental.tar /tmp/dvdrental.tar
 
 # Copiar script de inicialización
-COPY 01-restore-dvdrental.sh /docker-entrypoint-initdb.d/01-restore-dvdrental.sh
+COPY --chown=postgres:postgres 01-restore-dvdrental.sh /docker-entrypoint-initdb.d/01-restore-dvdrental.sh
 
 # Dar permisos de ejecución
 RUN chmod +x /docker-entrypoint-initdb.d/01-restore-dvdrental.sh

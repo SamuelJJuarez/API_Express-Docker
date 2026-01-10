@@ -70,6 +70,6 @@ echo "=========================================="
 echo ""
 
 # Limpiar archivo temporal
-rm -f /tmp/dvdrental.tar
+rm -f /tmp/dvdrental.tar || true
 
 exit 0

@@ -3,7 +3,7 @@ Configuración de la aplicación
 """
 
 # URL base del backend API
-API_BASE_URL = "http://localhost:3000"
+API_BASE_URL = "http://mi-api.local"
 
 # Timeout para peticiones HTTP (en segundos)
 REQUEST_TIMEOUT = 10
