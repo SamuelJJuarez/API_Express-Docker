@@ -12,7 +12,7 @@ ENV POSTGRES_DB=dvdrental \
     POSTGRES_PASSWORD=postgres
 
 # Copiar el archivo tar de la base de datos
-COPY dvdrental.tar /tmp/dvdrental.tar
+COPY --chown=postgres:postgres dvdrental.tar /tmp/dvdrental.tar
 
 # Copiar script de inicialización
 COPY --chown=postgres:postgres 01-restore-dvdrental.sh /docker-entrypoint-initdb.d/01-restore-dvdrental.sh
